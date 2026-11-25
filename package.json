@@ -1,0 +1,11 @@
+{
+  "name": "saakht",
+  "version": "0.1.0",
+  "description": "A document structure engine build from scratch",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "type": "module"
+}
